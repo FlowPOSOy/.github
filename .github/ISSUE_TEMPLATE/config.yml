@@ -1,0 +1,7 @@
+# Org-wide default for every FlowPOSOy repo without its own .github/ISSUE_TEMPLATE.
+# Issue tracking moved to Jira (2026-12-03); GitHub issues are kept read-only for history.
+blank_issues_enabled: false
+contact_links:
+  - name: Open an issue in Jira (MANDO)
+    url: https://restolution.atlassian.net/jira/software/c/projects/MANDO/list
+    about: Mando issues and projects are tracked in Jira. GitHub issues are no longer used.
